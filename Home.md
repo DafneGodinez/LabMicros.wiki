@@ -77,4 +77,8 @@ Al principio hubo un poco de confusión al conectar los push buttons, pero fuera
 
 ![IMG_6202](https://user-images.githubusercontent.com/100607631/157731746-a720119b-fef7-4ace-aaae-83f92ba028d7.jpg)
 
+# Link del video:
+
+https://youtu.be/Eg259VARImA
+
 
