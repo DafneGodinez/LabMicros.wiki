@@ -22,6 +22,9 @@ Evaluar los conocimientos adquiridos en las 2 prácticas previas
 
 1. ¿Cómo garantizas que los retardos son de aproximadamente 1 segundo?
 
-Con el cálculo que realizamos para la práctica 2, 
+Con el cálculo que realizamos para la práctica 2. Usamos 2 loops uno interno y otro externo, el interno es una constante que contiene el valor 28168 que asegura que sean 16MHz, mientras que al loop externo se le asigna el valor requerido para hacer un retardo de 1 seg, en nuestro caso, el valor fue de 142.
 
 2. Presenta el diagrama de flujo del programa desarrollado
+
+![PracticaIntegradora drawio](https://user-images.githubusercontent.com/100607631/159990067-1d183f1e-f973-4190-a9e1-2c06263a8c91.png)
+
