@@ -28,3 +28,9 @@ Con el cálculo que realizamos para la práctica 2. Usamos 2 loops uno interno y
 
 ![PracticaIntegradora drawio](https://user-images.githubusercontent.com/100607631/159990067-1d183f1e-f973-4190-a9e1-2c06263a8c91.png)
 
+# Modelo físico 
+
+![IMG_6346](https://user-images.githubusercontent.com/100607631/159993482-dc5e17f6-5ca6-4983-bc10-9dd7b60e66f1.jpg)
+
+![IMG_6347](https://user-images.githubusercontent.com/100607631/159993497-9433fe3d-5ccb-418e-90ac-072505c9a6cc.jpg)
+
