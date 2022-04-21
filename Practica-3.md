@@ -35,5 +35,9 @@ Preguntas y resultados
 
 1. ¿Cómo implementaste la detección del pulso generado por el sensor y cómo lo mediste?
 
-2. Menciona alg ́un otro problema presentado y la forma de solucionarlo
+Para detectar el pulso, encendimos el pin que correspondía al trigger y le pasamos un delay de 10us, para leer ese pulso utilizamos el 
+timer1 y su interrupción para que medir el tiempo en qué tardaba.
 
+2. Menciona algún otro problema presentado y la forma de solucionarlo
+
+Al principio tuvimos un poco de dificultad para utilizar las interrupciones con el timer, pero al final lo pudimos resolver cambiando el prescaler que teníamos y dejando la frecuencia en 16 MHz 
