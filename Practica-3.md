@@ -40,12 +40,12 @@ cruciales.
 
 1. ¿Cómo implementaste la detección del pulso generado por el sensor y cómo lo mediste?
 
-Para detectar el pulso, encendimos el pin que correspondía al trigger y le pasamos un delay de 10us, para leer ese pulso utilizamos el 
-timer1 y su interrupción para que medir el tiempo en qué tardaba.
+Para generar el pulso, encendimos el pin que correspondía al trigger y le pasamos un delay de 10us, para leerlo utilizamos el 
+timer1 y su interrupción para que medir el tiempo en qué tardaba y luego usar ese tiempo con la fórmula y obtener la distancia 
 
 2. Menciona algún otro problema presentado y la forma de solucionarlo
 
-Al principio tuvimos un poco de dificultad para utilizar las interrupciones con el timer, pero al final lo pudimos resolver cambiando el prescaler que teníamos y dejando la frecuencia en 16 MHz 
+Al principio tuvimos un poco de dificultad en cómo utilizar las interrupciones con el timer, pero al final lo pudimos resolver cambiando el prescaler que teníamos y dejando la frecuencia en 16 MHz 
 
 ## Video de evidencia: 
 
