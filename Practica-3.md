@@ -28,3 +28,12 @@ Material:
 -LCD
 
 Diagrama:
+
+Modelo físico:
+
+Preguntas y resultados 
+
+1. ¿Cómo implementaste la detección del pulso generado por el sensor y cómo lo mediste?
+
+2. Menciona alg ́un otro problema presentado y la forma de solucionarlo
+
