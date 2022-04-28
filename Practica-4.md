@@ -10,12 +10,12 @@ Integrantes:
 
 -Francisco Martínez López A01731560
 
-Objetivo:
+## Objetivo:
 
 El estudiante implementará un sistema basado en microcontrolador y desarrollado con el compilador XC8. El sistema permitirá instrumentar
  una bocina o audífonos para reproducir al menos 3 melodías.
 
-Material:
+## Material:
 
 -Protoboard
 
@@ -25,13 +25,13 @@ Material:
 
 -Bocina
 
-Diagrama:
+## Diagrama:
 
 
-Modelo físico:
+## Modelo físico:
 
 
-Preguntas y resultados
+## Preguntas y resultados
 
 1.¿Cómo se define la frecuencia base que genera el timer?
 
@@ -39,4 +39,4 @@ Preguntas y resultados
 
 3. Menciona algún otro problema presentado y la forma de solucionarlo
 
-Video de evidencia:
+## Video de evidencia:
