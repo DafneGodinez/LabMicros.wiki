@@ -51,3 +51,5 @@ se pudo haber optado por usar un timeout de 1us
 Al momento de declarar las pausas para cada nota había problemas con el método ISR del timer0, se solucionó al crear un método fuera del ISR para controlar los delays. 
 
 ## Video de evidencia:
+
+https://youtu.be/lgP2Da77QRc
