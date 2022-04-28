@@ -2,7 +2,7 @@
 
 Profesor: Emmanuel Torres Rios
 
-Integrantes:
+## Integrantes:
 
 -Moisés Miles Barajas A01730779
 
