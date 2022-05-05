@@ -32,6 +32,7 @@ reproducción de su melodía, para una de las tres canciones almacenadas
 
 ## Modelo físico:
 
+![IMG_FC4844A017A3-1](https://user-images.githubusercontent.com/100607631/166971989-4ae5a0ea-63c7-4316-b3a0-9b6c6de93305.jpeg)
 
 ## Preguntas y resultados
 
