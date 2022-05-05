@@ -29,6 +29,7 @@ reproducción de su melodía, para una de las tres canciones almacenadas
 
 ## Diagrama:
 
+![IMG_0176](https://user-images.githubusercontent.com/100607631/166980226-3e66c996-c111-4799-a3c6-43f6e66660ac.jpg)
 
 ## Modelo físico:
 
@@ -41,6 +42,9 @@ Usamos 3 arreglos distintos para cada velocidad, la 2a velocidad es 2 veces más
 Implementamos descansos entre cada nota que van de 4, 3, 2 ms, respectivamente. 
 
 2. Presenta el diagrama de flujo del programa desarrollado
+
+![PractIntegradora drawio](https://user-images.githubusercontent.com/100607631/166978144-567dc4a9-f262-4938-bc3b-814bd2e121ff.png)
+
 
 ## Video de evidencia:
 
