@@ -20,4 +20,6 @@ Se diseñar un juego en el que a través de un potenciómetro se controla la pos
 
 ## Diagrama:
 
+- atmega328
+
 ## Modelo Físico:
