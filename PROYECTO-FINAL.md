@@ -18,8 +18,6 @@ Se diseñar un juego en el que a través de un potenciómetro se controla la pos
 
 ## Material:
 
-## Diagrama:
-
 - Arduino nano
 
 - Buzzer
@@ -27,6 +25,9 @@ Se diseñar un juego en el que a través de un potenciómetro se controla la pos
 - 3 Potenciómetros
 
 - LCD
+
+## Diagrama:
+
 
 ## Modelo Físico:
 
