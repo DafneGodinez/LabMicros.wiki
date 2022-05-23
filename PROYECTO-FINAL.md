@@ -28,8 +28,13 @@ Se diseñar un juego en el que a través de un potenciómetro se controla la pos
 
 ## Diagrama:
 
+![WhatsApp Image 2022-05-23 at 12 16 42 PM](https://user-images.githubusercontent.com/100607631/169873597-045a9c4e-be96-45a3-a4cd-803710013a60.jpeg)
 
 ## Modelo Físico:
 
 ![IMG_7105](https://user-images.githubusercontent.com/100607631/169871366-d6e61ba1-5c3c-4889-8756-ab4754370852.jpg)
+
+## Conclusiones:
+
+## Video para ExpoIngenierías:
 
