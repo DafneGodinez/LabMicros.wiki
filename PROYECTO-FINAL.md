@@ -24,8 +24,11 @@ Se diseñar un juego en el que a través de un potenciómetro se controla la pos
 
 - Buzzer
 
-- Potenciómetro para modular la intensidad del sonido
+- 3 Potenciómetros
 
 - LCD
 
 ## Modelo Físico:
+
+![IMG_7105](https://user-images.githubusercontent.com/100607631/169871366-d6e61ba1-5c3c-4889-8756-ab4754370852.jpg)
+
